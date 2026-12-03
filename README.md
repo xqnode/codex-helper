@@ -540,3 +540,7 @@ A：Computer Use 依赖 Codex 本地的 `node_repl`（需 `[features] js_repl = 
 ## 免责声明
 
 本项目为非官方工具，与 OpenAI、DeepSeek 等公司无关联。请遵守各模型服务商使用条款；API Key 仅存于本地，请妥善保管。
+
+---
+
+维护者：[程序员青戈](https://github.com/xqnode) · 更多 AI 应用开发与 Agent 实战教程见 [青戈AI小栈（ai.codenice.cn）](https://ai.codenice.cn/)。
